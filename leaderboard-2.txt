@@ -1,0 +1,1 @@
+{"bishal": -1, "jesish": 6, "rojit": 1}
